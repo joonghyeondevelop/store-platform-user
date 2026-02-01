@@ -1,0 +1,52 @@
+.register_address_wrap {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.register_address_header_wrap {
+    width: 90%;
+}
+
+.register_address_input_wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 90%;
+    gap: 10px;
+}
+
+.register_address_map {
+    background-color: #f2f3f6;
+    border: 15px;
+    height: 175px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.register_address_map p {
+    margin: 0;
+}
+
+.register_address_map p:nth-child(1) {
+    font-size: 16px;
+    font-weight: bold;
+    color: #505050;
+}
+.register_address_map p:nth-child(2) {
+    font-size: 14px;
+    font-weight: 500;
+    color: #767676;
+}
+
+.register_address_button_wrap {
+    width: 90%;
+}

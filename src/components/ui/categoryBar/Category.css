@@ -1,0 +1,26 @@
+.category {
+    display: flex;
+    flex-direction: row;
+    padding: 0 20px 10px 20px;
+    gap: 10px;
+}
+
+.category div {
+    width: 36px;
+    height: 24px;
+    border-radius: 16px;
+    padding: 6px 12px;
+    background-color: #f3f3f3;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #a5abb3;
+    font-weight: 500;
+}
+
+.category .active {
+    background-color: #ff7f2a;
+    color: #ffffff;
+}

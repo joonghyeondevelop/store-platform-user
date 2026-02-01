@@ -1,0 +1,38 @@
+.NavBar_wrap {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.button_page {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.icon {
+    width: 28px;
+    height: 28px;
+    color: #dddddd;
+}
+
+.icon * {
+    fill: currentColor;
+    stroke: currentColor;
+}
+
+.icon.active {
+    color: #000000;
+}
+
+.button_page_label {
+    color: #dddddd;
+    font-weight: 500;
+}
+
+.button_page_label.active {
+    color: #000000;
+}

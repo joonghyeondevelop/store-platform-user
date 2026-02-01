@@ -1,0 +1,23 @@
+.section_card {
+    width: 100%;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    background-color: #f8f8f8;
+}
+
+.section_header {
+    display: flex;
+    align-items: center;
+    color: #212121;
+    font-size: 18px;
+    font-weight: 600;
+    height: 38px;
+    padding: 10px 20px;
+}
+
+.section_list {
+    display: flex;
+    flex-direction: column;
+}

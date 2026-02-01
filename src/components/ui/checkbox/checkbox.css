@@ -1,0 +1,59 @@
+.control-container {
+    display: flex;
+    position: relative;
+}
+.control-container + .control-container {
+    margin-top: 0.7em;
+}
+.screen-reader {
+    /* 스크린 리더를 고려해서 체크박스를 화면에서 숨김 */
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    margin: -1px;
+    clip-path: inset(50%);
+}
+.label-box {
+    position: relative;
+}
+.check-icon {
+    width: 1em;
+    height: 1em;
+    border-radius: 50%;
+    background-color: #dddddd;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.check-icon::before {
+    content: "";
+    position: absolute;
+    box-sizing: border-box;
+    width: 26%;
+    height: 50%;
+    left: 50%;
+    top: 55%;
+    transform: translateX(-50%) translateY(-70%) rotateZ(40deg);
+    border-right: 1.7px solid #fff;
+    border-bottom: 1.7px solid #fff;
+}
+.label-box label {
+    padding-left: 1.4em;
+    position: relative;
+    cursor: pointer;
+}
+[type="checkbox"]:checked + .label-box .check-icon {
+    border-color: #ff7f2a;
+    background-color: #ff7f2a;
+}
+[type="checkbox"]:checked + .label-box .check-icon::before {
+    border-color: #fff;
+}
+
+.label_text {
+    color: #505050;
+}

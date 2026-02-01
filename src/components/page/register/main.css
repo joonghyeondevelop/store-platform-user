@@ -1,0 +1,35 @@
+.register_wrap {
+    min-width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.register_input_wrap {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.notice_text {
+    font-size: 14px;
+    font-weight: 400;
+    color: #b9c5d2;
+}
+
+.register_button_wrap {
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.register_button_wrap p {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}

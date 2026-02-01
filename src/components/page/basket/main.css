@@ -1,0 +1,33 @@
+.basket_wrap {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.basket_checkbox_header {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.delete_list {
+    color: #b4b4b4;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.basket_checkbox_header > div:nth-child(1) {
+    display: flex;
+    flex-direction: row;
+}
+
+.basket_card_wrap {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}

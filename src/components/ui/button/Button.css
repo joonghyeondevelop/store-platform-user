@@ -1,0 +1,25 @@
+.button_wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* width: 90%; */
+}
+
+.button_style {
+    background-color: #ff7f2a;
+    min-height: 52px;
+    padding: 10px 14px;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+.basket {
+    background-color: #fff3ea;
+    color: #ff7f2a;
+}

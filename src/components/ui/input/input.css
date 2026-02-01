@@ -1,0 +1,26 @@
+.input_wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 800;
+    color: #505050;
+}
+
+.input {
+    border-radius: 14px;
+    padding: 12px 16px;
+    background-color: #f2f3f6;
+    border: none;
+    height: 44px;
+    font-size: 16px;
+}
+
+.input::placeholder {
+    color: #8a929e;
+    font-size: 16px;
+    font-weight: 500;
+}

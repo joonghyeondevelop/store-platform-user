@@ -1,0 +1,85 @@
+.basket_card {
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 10px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.basket_card_info_wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.basket_card_info {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.basket_card_info > div:nth-child(2) > img {
+    border-radius: 12px;
+}
+
+.basket_card_info > div:nth-child(3) {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.basket_card_count_button {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.basket_card_count_button > div:nth-child(1),
+.basket_card_count_button > div:nth-child(3) {
+    width: 30px;
+    height: 26px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #f3f3f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.basket_card_count_button > div:nth-child(2) {
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #87a480;
+    color: #fff;
+}
+
+.basket_card_payment_wrap {
+    padding: 16px 0 0 0;
+    border-top: 1px solid #ebeff5;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.basket_card_payment_wrap > div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: #505050;
+}
+
+.basket_card_payment_wrap > div:nth-child(1) > div:nth-child(2) {
+    font-weight: 600;
+}
+.basket_card_payment_wrap > div:nth-child(2) > div:nth-child(2) {
+    font-weight: 600;
+}
+.basket_card_payment_wrap > div:nth-child(3) > div:nth-child(2) {
+    font-weight: 600;
+}

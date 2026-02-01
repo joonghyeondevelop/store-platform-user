@@ -1,0 +1,27 @@
+.register_phone_wrap {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.register_phone_header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.register_phone_input_wrap {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+}
+
+.register_phone_button_wrap {
+    width: 90%;
+}

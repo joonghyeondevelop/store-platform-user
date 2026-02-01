@@ -1,0 +1,26 @@
+.login_main_wrap {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.label_style {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    gap: 20px;
+}
+
+.forget_password {
+    color: #ff7f2a;
+    font-weight: 500;
+    font-size: 14px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.login_button_wrap {
+    width: 90%;
+}
